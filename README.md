@@ -1,0 +1,2 @@
+# Jamailandia
+server dedicat
